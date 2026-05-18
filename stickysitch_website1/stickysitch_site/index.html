@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<!-- Sticky Sitch v1.0, locked 2026-05-05, see SNAPSHOTS/v1.0/VERSION.md -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sticky Sitch | Custom Labels & Stickers, Printed in Melbourne</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sticky Sitch | Custom Labels & Stickers, Printed in Melbourne">
+  <meta property="og:description" content="Custom labels and stickers for Australian businesses. Roll labels, sticker sheets, die-cuts. Free proof, 3–5 day turnaround, free shipping over $100.">
+  <meta property="og:image" content="https://stickysitch.com.au/assets/hero-labels.jpg">
+  <meta property="og:url" content="https://stickysitch.com.au/index.html">
+  <meta property="og:site_name" content="Sticky Sitch">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sticky Sitch | Custom Labels & Stickers, Printed in Melbourne">
+  <meta name="twitter:description" content="Custom labels and stickers for Australian businesses. Roll labels, sticker sheets, die-cuts. Free proof, 3–5 day turnaround, free shipping over $100.">
+  <meta name="twitter:image" content="https://stickysitch.com.au/assets/hero-labels.jpg">
+<meta name="description" content="Custom labels and stickers printed in Melbourne. Roll labels, sticker sheets, die-cut &amp; bumper stickers. Live pricing, free digital proof, 3–5 business day turnaround.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #FAFAF7; --bg-alt: #F5F4EE; --card: #FFFFFF;
+    --ink: #1A1A1A; --ink-soft: #3A3A3A; --muted: #6B6B68; --muted-light: #9A9A95;
+    --line: #E5E2DA; --line-soft: #EFEDE5;
+    --accent: #7E6BC2; --accent-deep: #5B4BA8; --accent-soft: #ECEAF8; --accent-tint: #F3F1FC; --accent-light: #B8AEE0;
+    --green: #2d9b5e; --yellow: #F4D03F;
+    --shadow-sm: 0 2px 8px -2px rgba(0,0,0,0.06);
+    --shadow-md: 0 12px 28px -8px rgba(0,0,0,0.10);
+    --shadow-lg: 0 24px 48px -12px rgba(126,107,194,0.18);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Inter', -apple-system, sans-serif; font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+  button { font-family: inherit; cursor: pointer; }
+  em { font-style: normal; color: var(--accent); font-weight: 600; }
+
+  /* ANNOUNCEMENT */
+  .ann { background: var(--ink); color: var(--bg); padding: 11px 0; overflow: hidden; }
+  .ann-track { display: flex; gap: 48px; white-space: nowrap; animation: ann-scroll 25s linear infinite; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.4px; }
+  .ann-track span { flex-shrink: 0; }
+  .ann-hl { color: var(--accent-light); }
+  .ann-cta { color: var(--accent-light); text-decoration: underline; text-underline-offset: 3px; }
+  @keyframes ann-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  /* NAV */
+  nav#nav { background: var(--bg); border-bottom: 1px solid var(--line); padding: 18px 32px; display: flex; align-items: center; gap: 32px; position: sticky; top: 0; z-index: 100; }
+  .n-logo { font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 20px; letter-spacing: -0.5px; color: var(--ink); }
+  .n-logo span { color: var(--accent); }
+  .n-links { list-style: none; padding: 0; margin: 0; display: flex; gap: 28px; align-items: center; flex: 1; }
+  .n-links > li { position: relative; }
+  .n-links > li > a { font-size: 14px; font-weight: 500; color: var(--ink-soft); padding: 8px 0; display: inline-flex; align-items: center; gap: 4px; transition: color 0.15s; }
+  .n-links > li > a:hover, .n-links > li > a.active { color: var(--accent); }
+  .n-links .has-drop > a::after { content: '▾'; font-size: 10px; opacity: 0.6; }
+  .drop { position: absolute; top: 100%; left: -16px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px; min-width: 220px; box-shadow: var(--shadow-md); opacity: 0; visibility: hidden; transform: translateY(4px); transition: all 0.15s; }
+  .has-drop:hover .drop { opacity: 1; visibility: visible; transform: translateY(0); }
+  .drop a { display: block; padding: 9px 12px; border-radius: 6px; font-size: 13px; color: var(--ink); }
+  .drop a:hover { background: var(--accent-soft); color: var(--accent); }
+  .n-act { display: flex; gap: 12px; align-items: center; }
+  .n-q { background: var(--accent); color: var(--bg); padding: 10px 18px; border-radius: 8px; font-size: 13px; font-weight: 600; transition: background 0.15s; }
+  .n-q:hover { background: var(--accent-deep); }
+  .n-cart { display: inline-flex; align-items: center; gap: 7px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 8px; font-size: 13px; font-weight: 500; color: var(--ink); transition: all 0.15s; }
+  .n-cart:hover { border-color: var(--accent); color: var(--accent); }
+  .burger { display: none; background: none; border: 1px solid var(--line); border-radius: 8px; width: 40px; height: 40px; flex-direction: column; gap: 4px; align-items: center; justify-content: center; padding: 0; }
+  .burger span { width: 18px; height: 2px; background: var(--ink); border-radius: 1px; }
+
+  /* HERO (homepage) */
+  .hero { background: var(--bg); border-bottom: 1px solid var(--line); }
+  .hero-inner { max-width: 1280px; margin: 0 auto; padding: 72px 32px 80px; display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: center; }
+  .h-eye { display: inline-flex; align-items: center; gap: 8px; background: var(--accent-soft); color: var(--accent-deep); font-size: 12px; font-weight: 600; padding: 7px 14px; border-radius: 100px; margin-bottom: 22px; }
+  .h-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); animation: blink 2s infinite; }
+  @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+  .hero h1 { font-family: 'Inter Tight', sans-serif; font-size: clamp(40px, 5.2vw, 64px); font-weight: 600; line-height: 1.0; letter-spacing: -1.8px; margin: 0 0 22px; color: var(--ink); }
+  .h-sub { font-size: 17px; color: var(--ink-soft); line-height: 1.55; max-width: 480px; margin-bottom: 30px; }
+  .h-btns { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 28px; }
+  .bp { background: var(--accent); color: var(--bg); border: none; padding: 14px 24px; border-radius: 10px; font-size: 14px; font-weight: 600; transition: all 0.15s; display: inline-flex; align-items: center; gap: 6px; }
+  .bp:hover { background: var(--accent-deep); transform: translateY(-1px); box-shadow: 0 8px 20px -6px rgba(126,107,194,0.4); }
+  .bo { background: var(--card); color: var(--ink); border: 1px solid var(--line); padding: 14px 24px; border-radius: 10px; font-size: 14px; font-weight: 600; transition: all 0.15s; display: inline-flex; align-items: center; gap: 6px; }
+  .bo:hover { border-color: var(--accent); color: var(--accent); }
+  .blg { padding: 16px 28px; font-size: 15px; }
+  .bsm { padding: 10px 16px; font-size: 13px; }
+  .h-checks { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+  .h-checks span { font-size: 13px; font-weight: 500; color: var(--ink-soft); display: flex; align-items: center; gap: 7px; }
+  .h-checks span::before { content: ''; width: 16px; height: 16px; border-radius: 50%; background: var(--accent); flex-shrink: 0; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='3'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E"); background-size: 60%; background-repeat: no-repeat; background-position: center; }
+  .h-vis { position: relative; }
+  .h-img { border-radius: 16px; overflow: hidden; aspect-ratio: 1/1.05; box-shadow: 0 32px 80px -20px rgba(126,107,194,0.25); }
+  .h-img img { width: 100%; height: 100%; object-fit: cover; }
+  .h-card { position: absolute; bottom: -18px; left: -18px; background: var(--ink); color: var(--bg); border-radius: 12px; padding: 14px 18px; display: flex; align-items: center; gap: 12px; box-shadow: var(--shadow-md); max-width: 260px; }
+  .h-cdot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent-light); flex-shrink: 0; animation: blink 2s infinite; }
+  .h-ct { font-size: 13px; font-weight: 600; }
+  .h-cs { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--accent-light); margin-top: 3px; letter-spacing: 0.3px; }
+  .h-badge { position: absolute; top: 18px; right: -12px; background: var(--accent); color: var(--bg); border-radius: 10px; padding: 11px 16px; font-family: 'Inter Tight', sans-serif; font-size: 12px; font-weight: 600; line-height: 1.3; text-align: center; box-shadow: 0 8px 20px -6px rgba(126,107,194,0.35); }
+
+  /* PAGE HERO (subpages) */
+  .ph { background: var(--bg); border-bottom: 1px solid var(--line); padding: 56px 32px 64px; }
+  .ph-inner { max-width: 1280px; margin: 0 auto; }
+  .ph-crumb { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.6px; color: var(--muted); margin-bottom: 18px; }
+  .ph-crumb a { color: var(--muted); }
+  .ph-crumb a:hover { color: var(--accent); }
+  .ph h1 { font-family: 'Inter Tight', sans-serif; font-size: clamp(36px, 4.5vw, 56px); font-weight: 600; line-height: 1.05; letter-spacing: -1.6px; margin: 0 0 18px; color: var(--ink); }
+  .ph-lede { font-size: 17px; color: var(--ink-soft); line-height: 1.6; max-width: 640px; margin: 0 0 24px; }
+  .ph-meta { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 8px; }
+  .ph-meta span { font-size: 13px; font-weight: 500; color: var(--ink-soft); display: flex; align-items: center; gap: 7px; }
+  .ph-meta span::before { content: ''; width: 16px; height: 16px; border-radius: 50%; background: var(--accent); flex-shrink: 0; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='3'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E"); background-size: 60%; background-repeat: no-repeat; background-position: center; }
+  .ph-2col { display: grid; grid-template-columns: 1.2fr 1fr; gap: 56px; align-items: center; }
+  .ph-2col .ph-img { border-radius: 16px; overflow: hidden; aspect-ratio: 1.1/1; box-shadow: 0 24px 60px -16px rgba(126,107,194,0.22); }
+  .ph-2col .ph-img img { width: 100%; height: 100%; object-fit: cover; }
+
+  /* TRUST STRIP */
+  .ts-strip { background: var(--card); border-bottom: 1px solid var(--line); padding: 22px 32px; display: flex; align-items: center; justify-content: center; gap: 36px; flex-wrap: wrap; }
+  .ts { display: flex; align-items: center; gap: 9px; font-size: 13px; font-weight: 500; color: var(--ink-soft); }
+  .ts svg { color: #D4A520; flex-shrink: 0; }
+  .ts-sep { width: 1px; height: 18px; background: var(--line); }
+
+  /* TRUSTED BY */
+  .trusted { padding: 44px 32px; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .trusted-inner { max-width: 1280px; margin: 0 auto; }
+  .trusted-label { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 1.5px; color: var(--muted); text-transform: uppercase; font-weight: 500; text-align: center; margin-bottom: 26px; }
+  .trusted-logos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 56px; }
+  .logo-item { font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 22px; color: var(--muted); letter-spacing: -0.4px; opacity: 0.55; transition: opacity 0.2s; }
+  .logo-item:hover { opacity: 1; }
+  .logo-lulu { font-style: italic; }
+  .logo-adidas { text-transform: lowercase; letter-spacing: -0.8px; }
+  .logo-fl { letter-spacing: 0.5px; }
+  .logo-tm { font-family: 'Inter', sans-serif; font-weight: 700; font-size: 20px; }
+  .logo-ch { font-style: italic; font-size: 24px; }
+  .logo-dm { font-family: 'Inter', sans-serif; font-weight: 700; font-size: 19px; }
+
+  /* SECTIONS */
+  .sec { padding: 88px 32px; }
+  .sec-alt { background: var(--bg-alt); }
+  .w { max-width: 1280px; margin: 0 auto; }
+  .sh { text-align: center; max-width: 720px; margin: 0 auto 56px; }
+  .sl { display: inline-flex; align-items: center; gap: 7px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 1.4px; color: var(--accent); text-transform: uppercase; font-weight: 500; margin-bottom: 18px; }
+  .sl::before { content: '●'; font-size: 9px; }
+  .sec h2 { font-family: 'Inter Tight', sans-serif; font-size: clamp(34px, 4vw, 48px); font-weight: 600; line-height: 1.05; letter-spacing: -1.4px; margin: 0 0 14px; color: var(--ink); }
+  .sec .sh p { font-size: 16px; color: var(--ink-soft); line-height: 1.6; margin: 0; }
+
+  /* PRODUCTS GRID (homepage) */
+  .pg { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 22px; }
+  .pc { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; transition: all 0.25s cubic-bezier(0.4,0,0.2,1); position: relative; }
+  .pc:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: var(--accent-light); }
+  .pc.pc-feat { border-color: var(--accent); box-shadow: 0 16px 36px -12px rgba(126,107,194,0.18); }
+  .pi { aspect-ratio: 1.4/1; overflow: hidden; position: relative; }
+  .pi img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s cubic-bezier(0.4,0,0.2,1); }
+  .pc:hover .pi img { transform: scale(1.05); }
+  .pb-badge { position: absolute; top: 14px; right: 14px; background: var(--accent); color: var(--bg); padding: 6px 11px; border-radius: 100px; font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 600; letter-spacing: 0.4px; text-transform: uppercase; }
+  .pb { padding: 26px 26px 28px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+  .p-cat { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--accent); letter-spacing: 1.2px; text-transform: uppercase; font-weight: 500; }
+  .pb h3 { font-family: 'Inter Tight', sans-serif; font-size: 24px; font-weight: 600; line-height: 1.15; letter-spacing: -0.5px; margin: 0; }
+  .pb > p { font-size: 14px; color: var(--ink-soft); line-height: 1.55; margin: 0; }
+  .p-feats { list-style: none; padding: 0; margin: 6px 0 0; display: flex; flex-direction: column; gap: 7px; }
+  .p-feats li { font-size: 13px; color: var(--ink-soft); padding-left: 20px; position: relative; line-height: 1.45; }
+  .p-feats li::before { content: ''; position: absolute; left: 0; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent-soft); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237E6BC2' stroke-width='4'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E"); background-size: 65%; background-repeat: no-repeat; background-position: center; }
+  .p-price { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing: 0.3px; padding-top: 14px; margin-top: 4px; border-top: 1px solid var(--line-soft); }
+  .p-price strong { color: var(--ink); font-family: 'Inter Tight', sans-serif; font-size: 18px; font-weight: 600; letter-spacing: -0.3px; }
+  .p-cta { font-size: 13px; font-weight: 600; color: var(--accent); margin-top: 6px; display: inline-flex; align-items: center; gap: 5px; transition: gap 0.2s; }
+  .pc:hover .p-cta { gap: 9px; }
+
+  /* QUOTE BAR */
+  .qbar { margin-top: 44px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 28px 36px; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+  .qbar h3 { font-family: 'Inter Tight', sans-serif; font-size: 22px; font-weight: 600; margin: 0 0 4px; letter-spacing: -0.4px; }
+  .qbar p { font-size: 14px; color: var(--ink-soft); margin: 0; }
+
+  /* WHY US */
+  .why-g { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 22px; }
+  .wc { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 28px; display: flex; gap: 16px; align-items: flex-start; transition: all 0.2s; }
+  .wc:hover { border-color: var(--accent-light); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .wi { width: 44px; height: 44px; flex-shrink: 0; background: var(--accent-soft); color: var(--accent); border-radius: 10px; display: flex; align-items: center; justify-content: center; }
+  .wc h4 { font-family: 'Inter Tight', sans-serif; font-size: 17px; font-weight: 600; margin: 0 0 8px; letter-spacing: -0.3px; }
+  .wc > div:last-child p { font-size: 14px; color: var(--ink-soft); line-height: 1.55; margin: 0; }
+
+  /* USE CASES */
+  .ug { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 22px; }
+  .uc { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 28px; transition: all 0.2s; }
+  .uc:hover { border-color: var(--accent-light); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .uci { width: 44px; height: 44px; background: var(--accent-soft); color: var(--accent); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+  .uc h4 { font-family: 'Inter Tight', sans-serif; font-size: 18px; font-weight: 600; margin: 0 0 8px; letter-spacing: -0.3px; }
+  .uc p { font-size: 14px; color: var(--ink-soft); line-height: 1.55; margin: 0 0 14px; }
+  .utag { display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--accent); letter-spacing: 0.5px; padding: 5px 10px; background: var(--accent-soft); border-radius: 6px; font-weight: 500; }
+
+  /* HOW IT WORKS */
+  .steps3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 22px; max-width: 1100px; margin: 0 auto; }
+  .step3 { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 32px 28px; }
+  .step3-num { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--accent); letter-spacing: 1px; font-weight: 600; margin-bottom: 14px; }
+  .step3 h4 { font-family: 'Inter Tight', sans-serif; font-size: 22px; font-weight: 600; margin: 0 0 10px; letter-spacing: -0.4px; }
+  .step3 p { font-size: 14px; color: var(--ink-soft); line-height: 1.55; margin: 0; }
+
+  /* REVIEWS */
+  .reviews-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; margin-bottom: 44px; flex-wrap: wrap; }
+  .reviews-head h2 { margin-bottom: 0; }
+  .reviews-rating { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 22px; display: flex; align-items: center; gap: 14px; }
+  .google-g { width: 32px; height: 32px; border-radius: 50%; background: conic-gradient(from 0deg, #4285F4, #34A853, #FBBC05, #EA4335, #4285F4); display: flex; align-items: center; justify-content: center; color: white; font-family: 'Inter Tight'; font-weight: 700; font-size: 16px; flex-shrink: 0; }
+  .reviews-rating-stars { display: flex; flex-direction: column; gap: 3px; }
+  .reviews-rating-stars .stars { color: #FBBC05; font-size: 14px; letter-spacing: 1px; }
+  .reviews-rating-stars .stars b { color: var(--ink); font-weight: 600; margin-left: 6px; font-family: 'Inter Tight'; }
+  .reviews-rating-stars span { font-size: 11px; color: var(--muted); font-family: 'JetBrains Mono', monospace; letter-spacing: 0.2px; }
+  .rg { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 18px; }
+  .rc { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 12px; }
+  .rc-head { display: flex; gap: 12px; align-items: center; }
+  .rc-av { width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Inter Tight'; font-weight: 600; font-size: 14px; color: white; flex-shrink: 0; }
+  .rc-av.av-1 { background: linear-gradient(135deg, #4285F4, #1a73e8); }
+  .rc-av.av-2 { background: linear-gradient(135deg, #34A853, #137333); }
+  .rc-av.av-3 { background: linear-gradient(135deg, #FBBC05, #d39e00); }
+  .rc-av.av-4 { background: linear-gradient(135deg, #EA4335, #c5221f); }
+  .rc-meta { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+  .rc-name { font-size: 14px; font-weight: 600; color: var(--ink); }
+  .rc-name span { color: var(--accent); font-size: 11px; font-family: 'JetBrains Mono', monospace; font-weight: 400; letter-spacing: 0.2px; margin-left: 4px; }
+  .rc-date { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); }
+  .rc-stars { color: #FBBC05; font-size: 14px; letter-spacing: 1px; }
+  .rc p { font-size: 13.5px; color: var(--ink-soft); line-height: 1.55; margin: 0; flex: 1; }
+  .rc-badge { display: inline-flex; align-items: center; gap: 5px; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--accent); letter-spacing: 0.4px; padding-top: 10px; border-top: 1px solid var(--line-soft); text-transform: uppercase; font-weight: 500; }
+  .rc-badge::before { content: '✓'; }
+  .reviews-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 32px; color: var(--accent); font-weight: 500; font-size: 14px; text-decoration: underline; text-underline-offset: 4px; }
+
+  /* PACKLABB */
+  .cs-w { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+  .cs-t h2 { font-family: 'Inter Tight', sans-serif; font-size: 44px; font-weight: 600; line-height: 1.05; letter-spacing: -1.4px; margin: 0 0 18px; }
+  .cs-t > p { font-size: 16px; color: var(--ink-soft); line-height: 1.6; margin: 0 0 22px; }
+  .csl { list-style: none; padding: 0; margin: 0 0 28px; display: flex; flex-direction: column; gap: 9px; }
+  .csl li { font-size: 14px; color: var(--ink-soft); padding-left: 22px; position: relative; line-height: 1.5; }
+  .csl li::before { content: ''; position: absolute; left: 0; top: 6px; width: 13px; height: 13px; border-radius: 50%; background: var(--accent-soft); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237E6BC2' stroke-width='4'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E"); background-size: 65%; background-repeat: no-repeat; background-position: center; }
+  .csb { background: var(--ink); color: var(--bg); border-radius: 18px; padding: 48px 36px; text-align: center; }
+  .csblo { font-family: 'Inter Tight', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: -1.5px; margin-bottom: 8px; }
+  .csblo span { color: var(--accent-light); }
+  .csbta { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--accent-light); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 36px; }
+  .csbs { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; padding-top: 32px; border-top: 1px solid rgba(184,159,224,0.25); }
+  .csbst strong { display: block; font-family: 'Inter Tight', sans-serif; font-size: 22px; font-weight: 600; margin-bottom: 4px; }
+  .csbst span { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--accent-light); letter-spacing: 0.6px; text-transform: uppercase; }
+
+  /* FAQ */
+  .fwrap { display: grid; grid-template-columns: 1fr 1.4fr; gap: 64px; align-items: start; }
+  .fl h2 { font-family: 'Inter Tight', sans-serif; font-size: 38px; font-weight: 600; line-height: 1.1; letter-spacing: -1.2px; margin: 0 0 14px; }
+  .fl p { font-size: 15px; color: var(--ink-soft); line-height: 1.55; margin: 0 0 22px; }
+  .fi { border-bottom: 1px solid var(--line); }
+  .fi:first-child { border-top: 1px solid var(--line); }
+  .fq { width: 100%; background: none; border: none; padding: 22px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; font-family: 'Inter Tight', sans-serif; font-size: 16px; font-weight: 500; color: var(--ink); text-align: left; }
+  .fq:hover { color: var(--accent); }
+  .fqi { width: 28px; height: 28px; flex-shrink: 0; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 16px; transition: transform 0.2s; }
+  .fi.open .fqi { transform: rotate(45deg); }
+  .fa { display: none; padding: 0 0 22px; font-size: 14px; color: var(--ink-soft); line-height: 1.65; }
+  .fi.open .fa { display: block; }
+
+  /* FAQ category page */
+  .faq-cat { padding: 48px 0; border-bottom: 1px solid var(--line); }
+  .faq-cat:first-child { padding-top: 0; }
+  .faq-cat:last-child { border-bottom: none; padding-bottom: 0; }
+  .faq-cat-head { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--accent); letter-spacing: 1.4px; text-transform: uppercase; font-weight: 600; margin-bottom: 16px; }
+  .faq-cat h2 { font-family: 'Inter Tight'; font-size: 28px; font-weight: 600; margin: 0 0 22px; letter-spacing: -0.7px; }
+
+  /* FINAL CTA */
+  .fcta { background: var(--ink); color: var(--bg); padding: 88px 32px; }
+  .fcta-i { max-width: 760px; margin: 0 auto; text-align: center; }
+  .fcta-tag { display: inline-flex; align-items: center; gap: 7px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 1.4px; color: var(--accent-light); text-transform: uppercase; font-weight: 500; margin-bottom: 20px; }
+  .fcta-tag::before { content: '●'; font-size: 9px; }
+  .fcta h2 { font-family: 'Inter Tight', sans-serif; font-size: clamp(40px, 5vw, 56px); font-weight: 600; line-height: 1.05; letter-spacing: -1.6px; margin: 0 0 18px; color: var(--bg); }
+  .fcta h2 em { color: var(--accent-light); }
+  .fcta p { font-size: 16px; color: rgba(250,250,247,0.75); line-height: 1.6; margin: 0 0 32px; }
+  .fcta-bs { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 36px; }
+  .fcta-bs .bp { background: var(--accent-light); color: var(--ink); }
+  .fcta-bs .bp:hover { background: var(--bg); }
+  .fcta-bs .bo { background: transparent; color: var(--bg); border-color: rgba(250,250,247,0.3); }
+  .fcta-bs .bo:hover { border-color: var(--bg); color: var(--bg); }
+  .fcta-m { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: rgba(250,250,247,0.55); letter-spacing: 0.4px; }
+  .fcta-m a { color: var(--accent-light); text-decoration: underline; text-underline-offset: 3px; }
+
+  /* FOOTER */
+  footer { background: var(--bg-alt); border-top: 1px solid var(--line); padding: 64px 32px 32px; }
+  .ft { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 48px 32px; padding-bottom: 48px; border-bottom: 1px solid var(--line); }
+  .fbr .flo { font-family: 'Inter Tight', sans-serif; font-size: 22px; font-weight: 600; letter-spacing: -0.5px; color: var(--ink); margin-bottom: 14px; }
+  .fbr .flo span { color: var(--accent); }
+  .fbr p { font-size: 13.5px; color: var(--ink-soft); line-height: 1.55; margin: 0 0 18px; }
+  .fco { display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: var(--ink-soft); }
+  .fco a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  .fct { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 1.2px; color: var(--muted); text-transform: uppercase; font-weight: 500; margin-bottom: 16px; }
+  .fcol a { display: block; padding: 5px 0; font-size: 13px; color: var(--ink-soft); transition: color 0.15s; }
+  .fcol a:hover { color: var(--accent); }
+  .fb { max-width: 1280px; margin: 32px auto 0; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; font-size: 12px; color: var(--muted); font-family: 'JetBrains Mono', monospace; letter-spacing: 0.3px; }
+  .fps { display: flex; gap: 8px; flex-wrap: wrap; }
+  .fps span { padding: 5px 10px; background: var(--card); border: 1px solid var(--line); border-radius: 5px; font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 600; color: var(--ink-soft); letter-spacing: 0; }
+
+  /* HELP FAB */
+  .help-fab { position: fixed; bottom: 24px; right: 24px; z-index: 150; display: flex; flex-direction: column-reverse; align-items: flex-end; gap: 12px; pointer-events: none; }
+  .help-fab-toggle { pointer-events: auto; display: flex; align-items: center; gap: 8px; background: var(--accent); color: var(--bg); border: none; padding: 12px 18px 12px 14px; border-radius: 100px; font-family: 'Inter', sans-serif; font-size: 13px; font-weight: 600; cursor: pointer; box-shadow: 0 8px 20px -4px rgba(126,107,194,0.35); transition: all 0.2s; }
+  .help-fab-toggle:hover { background: var(--accent-deep); transform: translateY(-2px); }
+  .help-fab-panel { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; box-shadow: 0 16px 40px -8px rgba(0,0,0,0.18); width: 280px; opacity: 0; pointer-events: none; transform: translateY(8px) scale(0.96); transform-origin: bottom right; transition: all 0.2s cubic-bezier(0.4,0,0.2,1); }
+  .help-fab.open .help-fab-panel { opacity: 1; pointer-events: auto; transform: translateY(0) scale(1); }
+  .help-fab.open .help-fab-toggle { background: var(--ink); }
+  .hfp-h { font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 15px; margin-bottom: 4px; letter-spacing: -0.2px; }
+  .hfp-s { font-size: 12px; color: var(--muted); margin-bottom: 14px; line-height: 1.45; }
+  .hfa { display: flex; align-items: center; gap: 11px; padding: 10px 12px; border-radius: 8px; font-size: 13px; color: var(--ink); transition: background 0.15s; }
+  .hfa:hover { background: var(--accent-soft); color: var(--accent); }
+  .hfa svg { color: var(--accent); flex-shrink: 0; }
+  .hfa-name { font-weight: 600; font-size: 13px; display: block; }
+  .hfa-meta { font-size: 11px; color: var(--muted); font-family: 'JetBrains Mono', monospace; letter-spacing: 0.2px; }
+
+  /* MATERIAL CARD GRID */
+  .mcards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .mcard { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; transition: all 0.2s; }
+  .mcard:hover { border-color: var(--accent-light); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .mcard-img { aspect-ratio: 1.4/1; background: var(--bg-alt); overflow: hidden; }
+  .mcard-img img { width: 100%; height: 100%; object-fit: cover; }
+  .mcard-body { padding: 20px 22px 22px; }
+  .mcard-eye { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--accent); letter-spacing: 1px; text-transform: uppercase; font-weight: 500; margin-bottom: 8px; }
+  .mcard h4 { font-family: 'Inter Tight', sans-serif; font-size: 18px; font-weight: 600; margin: 0 0 8px; letter-spacing: -0.3px; }
+  .mcard p { font-size: 13px; color: var(--ink-soft); line-height: 1.55; margin: 0 0 12px; }
+  .mcard-tag { display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--accent); letter-spacing: 0.4px; padding: 4px 9px; background: var(--accent-soft); border-radius: 5px; font-weight: 500; }
+
+  /* PRODUCT TABS */
+  .ptabs { display: flex; gap: 6px; padding: 6px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; max-width: max-content; margin: 0 auto 36px; }
+  .ptab { background: none; border: none; padding: 12px 22px; font-family: 'Inter Tight', sans-serif; font-size: 14px; font-weight: 500; color: var(--ink-soft); border-radius: 8px; cursor: pointer; transition: all 0.15s; }
+  .ptab.active { background: var(--accent); color: var(--bg); }
+  .ptab:not(.active):hover { color: var(--accent); }
+  .pane { display: none; }
+  .pane.active { display: block; }
+
+  /* CSEC content sections */
+  .csec { padding: 72px 32px; }
+  .csec-w { max-width: 1100px; margin: 0 auto; }
+  .csec-w h2 { font-family: 'Inter Tight', sans-serif; font-size: clamp(30px, 3.6vw, 42px); font-weight: 600; line-height: 1.1; letter-spacing: -1.2px; margin: 0 0 18px; }
+  .csec-w h2 em { color: var(--accent); }
+  .csec-w > p { font-size: 16px; color: var(--ink-soft); line-height: 1.65; margin: 0 0 20px; max-width: 760px; }
+  .csec-w h3 { font-family: 'Inter Tight', sans-serif; font-size: 22px; font-weight: 600; margin: 28px 0 10px; letter-spacing: -0.4px; }
+
+  /* TEAM (about page) */
+  .team-g { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; max-width: 900px; margin: 0 auto; }
+  .tcard { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 32px; text-align: center; }
+  .tcard-av { width: 80px; height: 80px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: inline-flex; align-items: center; justify-content: center; font-family: 'Inter Tight'; font-weight: 600; font-size: 28px; letter-spacing: -1px; margin-bottom: 16px; }
+  .tcard h3 { font-family: 'Inter Tight', sans-serif; font-size: 22px; font-weight: 600; margin: 0 0 6px; letter-spacing: -0.3px; }
+  .tcard .role { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--accent); letter-spacing: 1px; text-transform: uppercase; font-weight: 500; margin-bottom: 14px; }
+  .tcard p { font-size: 14px; color: var(--ink-soft); line-height: 1.6; margin: 0; }
+
+  /* MATERIALS guide rows */
+  .mat-row { display: grid; grid-template-columns: 1fr 1.3fr; gap: 48px; padding: 48px 0; border-bottom: 1px solid var(--line); align-items: start; }
+  .mat-row:last-child { border-bottom: none; }
+  .mat-row .mat-img { border-radius: 14px; overflow: hidden; aspect-ratio: 1.2/1; }
+  .mat-row .mat-img img { width: 100%; height: 100%; object-fit: cover; }
+  .mat-row h3 { font-family: 'Inter Tight'; font-size: 28px; font-weight: 600; margin: 0 0 12px; letter-spacing: -0.6px; }
+  .mat-row .mat-eye { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--accent); letter-spacing: 1.2px; text-transform: uppercase; font-weight: 500; margin-bottom: 10px; }
+  .mat-row p { font-size: 15px; color: var(--ink-soft); line-height: 1.65; margin: 0 0 14px; }
+  .mat-row .mat-pros { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 18px; margin: 14px 0 18px; padding: 0; }
+  .mat-row .mat-pros li { list-style: none; font-size: 13px; color: var(--ink-soft); padding-left: 18px; position: relative; }
+  .mat-row .mat-pros li::before { content: '✓'; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+
+  /* QUIZ */
+  .quiz-wrap { max-width: 720px; margin: 0 auto; }
+  .quiz-bar { background: var(--card); border: 1px solid var(--line); border-radius: 100px; height: 8px; margin-bottom: 32px; overflow: hidden; }
+  .quiz-bar-fill { height: 100%; background: var(--accent); transition: width 0.4s cubic-bezier(0.4,0,0.2,1); border-radius: 100px; }
+  .quiz-step { display: none; }
+  .quiz-step.active { display: block; }
+  .quiz-step h2 { font-family: 'Inter Tight', sans-serif; font-size: 32px; font-weight: 600; line-height: 1.15; letter-spacing: -0.8px; margin: 0 0 24px; text-align: center; }
+  .quiz-opts { display: flex; flex-direction: column; gap: 12px; }
+  .quiz-opt { background: var(--card); border: 2px solid var(--line); border-radius: 14px; padding: 22px 24px; cursor: pointer; text-align: left; transition: all 0.15s; font-family: 'Inter', sans-serif; }
+  .quiz-opt:hover { border-color: var(--accent-light); transform: translateY(-1px); }
+  .quiz-opt.selected { border-color: var(--accent); background: var(--accent-tint); }
+  .quiz-opt strong { font-family: 'Inter Tight'; font-size: 16px; font-weight: 600; display: block; margin-bottom: 4px; color: var(--ink); }
+  .quiz-opt span { font-size: 13px; color: var(--ink-soft); line-height: 1.5; }
+  .quiz-nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 32px; }
+  .quiz-result { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 40px 32px; text-align: center; }
+  .quiz-result .qr-tag { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--accent); letter-spacing: 1.4px; text-transform: uppercase; font-weight: 500; margin-bottom: 16px; }
+  .quiz-result h2 { font-family: 'Inter Tight'; font-size: 30px; font-weight: 600; margin: 0 0 12px; letter-spacing: -0.7px; }
+  .quiz-result h2 em { color: var(--accent); }
+  .quiz-result p { font-size: 15px; color: var(--ink-soft); line-height: 1.6; margin: 0 0 24px; }
+  .quiz-result-cta { display: flex; flex-direction: column; gap: 10px; max-width: 380px; margin: 0 auto; }
+
+  /* CONTACT */
+  .contact-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 48px; max-width: 1100px; margin: 0 auto; align-items: start; }
+  .contact-info h2 { font-family: 'Inter Tight'; font-size: 32px; font-weight: 600; margin: 0 0 14px; letter-spacing: -0.8px; }
+  .contact-info > p { font-size: 15px; color: var(--ink-soft); line-height: 1.6; margin: 0 0 24px; }
+  .contact-row { display: flex; gap: 12px; align-items: flex-start; padding: 14px 0; border-top: 1px solid var(--line); font-size: 14px; }
+  .contact-row:first-of-type { border-top: none; }
+  .contact-row svg { color: var(--accent); flex-shrink: 0; margin-top: 2px; }
+  .contact-row strong { font-family: 'Inter Tight'; font-weight: 600; color: var(--ink); display: block; margin-bottom: 2px; }
+  .contact-row a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  .form-card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 32px; }
+  .form-row { margin-bottom: 18px; }
+  .form-row label { display: block; font-family: 'Inter Tight'; font-weight: 500; font-size: 13px; color: var(--ink); margin-bottom: 6px; }
+  .form-row input, .form-row textarea, .form-row select { width: 100%; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-family: inherit; font-size: 14px; color: var(--ink); transition: border-color 0.15s; }
+  .form-row input:focus, .form-row textarea:focus, .form-row select:focus { outline: none; border-color: var(--accent); }
+  .form-row textarea { min-height: 120px; resize: vertical; line-height: 1.5; }
+  .form-row-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+  /* SAMPLE PACK */
+  .sp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; max-width: 1100px; margin: 0 auto; align-items: center; }
+  .sp-img { border-radius: 16px; overflow: hidden; aspect-ratio: 1/1; box-shadow: var(--shadow-lg); }
+  .sp-img img { width: 100%; height: 100%; object-fit: cover; }
+  .sp-info h1 { font-family: 'Inter Tight'; font-size: clamp(34px, 4vw, 48px); font-weight: 600; line-height: 1.05; letter-spacing: -1.4px; margin: 0 0 16px; }
+  .sp-info h1 em { color: var(--accent); }
+  .sp-price-row { display: flex; align-items: baseline; gap: 14px; margin: 8px 0 24px; padding: 18px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .sp-price-row strong { font-family: 'Inter Tight'; font-size: 36px; font-weight: 600; letter-spacing: -1px; }
+  .sp-price-row span { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--accent); letter-spacing: 0.5px; text-transform: uppercase; }
+  .sp-credit { background: var(--accent-soft); border: 1px solid var(--accent-light); border-radius: 10px; padding: 14px 18px; font-size: 13px; color: var(--accent-deep); margin-bottom: 24px; display: flex; gap: 10px; align-items: flex-start; }
+  .sp-credit svg { color: var(--accent); flex-shrink: 0; margin-top: 1px; }
+  .sp-credit strong { display: block; margin-bottom: 2px; font-weight: 600; }
+  .sp-feats { list-style: none; padding: 0; margin: 0 0 24px; display: flex; flex-direction: column; gap: 10px; }
+  .sp-feats li { font-size: 14px; color: var(--ink-soft); padding-left: 22px; position: relative; line-height: 1.5; }
+  .sp-feats li::before { content: ''; position: absolute; left: 0; top: 6px; width: 13px; height: 13px; border-radius: 50%; background: var(--accent-soft); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237E6BC2' stroke-width='4'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E"); background-size: 65%; background-repeat: no-repeat; background-position: center; }
+
+  /* RESPONSIVE */
+  @media (max-width: 1024px) {
+    .hero-inner { grid-template-columns: 1fr; gap: 40px; padding: 56px 24px; }
+    .ph-2col { grid-template-columns: 1fr; gap: 32px; }
+    .ph { padding: 40px 24px 48px; }
+    .pg, .why-g, .ug, .steps3 { grid-template-columns: 1fr 1fr; }
+    .rg { grid-template-columns: 1fr 1fr; }
+    .cs-w { grid-template-columns: 1fr; gap: 40px; }
+    .fwrap { grid-template-columns: 1fr; gap: 32px; }
+    .ft { grid-template-columns: 1fr 1fr; gap: 40px 32px; }
+    .opt-btn { min-height: 44px !important; font-size: 13px !important; }
+    .n-links { display: none; }
+    .burger { display: flex; }
+    .ts-strip { gap: 18px 24px; padding: 16px 20px; }
+    .ts-sep { display: none; }
+    .mcards { grid-template-columns: 1fr 1fr; }
+    .mat-row { grid-template-columns: 1fr; gap: 24px; }
+    .contact-grid, .sp-grid { grid-template-columns: 1fr; gap: 32px; }
+    .form-row-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
+    nav#nav { padding: 14px 20px; gap: 14px; }
+    .sec { padding: 64px 20px; }
+    .hero-inner { padding: 44px 20px; }
+    .hero h1 { font-size: 38px; letter-spacing: -1px; }
+    .h-img { aspect-ratio: 1.1/1; }
+    .h-card { left: -8px; bottom: -10px; }
+    .h-badge { right: -6px; }
+    .pg, .why-g, .ug, .steps3, .rg { grid-template-columns: 1fr; }
+    .qbar { padding: 22px 24px; flex-direction: column; align-items: flex-start; }
+    .ft { grid-template-columns: 1fr; gap: 36px; }
+    .fb { flex-direction: column; align-items: flex-start; gap: 14px; }
+    .fcta { padding: 64px 20px; }
+    .reviews-head { flex-direction: column; align-items: flex-start; }
+    .help-fab-panel { width: calc(100vw - 32px); max-width: 320px; }
+    .hfa-meta { display: none; }
+    .help-fab-toggle .hf-label { display: none; }
+    .help-fab-toggle { padding: 14px; border-radius: 50%; }
+    .mcards { grid-template-columns: 1fr; }
+    .team-g { grid-template-columns: 1fr; }
+  }
+
+  /* ─── HERO SOCIAL PROOF BADGE ─── */
+  .h-social-proof { display: flex; align-items: center; gap: 10px; margin-top: 16px; padding: 12px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; max-width: max-content; }
+  .hsp-stars { color: #D4A520; font-size: 16px; letter-spacing: 2px; }
+  .hsp-text { font-size: 13px; color: var(--ink-soft); }
+  .hsp-text strong { color: var(--ink); }
+
+  /* ─── COMPETITOR COMPARISON GRID ─── */
+  .comp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 1000px; margin: 0 auto; }
+  .comp-card { border-radius: 16px; padding: 32px; }
+  .comp-us { background: var(--accent); color: var(--bg); }
+  .comp-them { background: var(--card); border: 1px solid var(--line); }
+  .comp-head { margin-bottom: 22px; }
+  .comp-badge { display: inline-block; background: rgba(255,255,255,0.2); color: var(--bg); font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 600; letter-spacing: 0.8px; text-transform: uppercase; padding: 6px 12px; border-radius: 6px; }
+  .comp-badge-grey { background: var(--bg-alt); color: var(--muted); }
+  .comp-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
+  .comp-list li { font-size: 14px; line-height: 1.5; display: flex; gap: 10px; align-items: flex-start; }
+  .comp-us .comp-list li { color: rgba(250,250,247,0.9); }
+  .comp-them .comp-list li { color: var(--ink-soft); }
+  .comp-tick { color: #7FD99A; font-weight: 700; flex-shrink: 0; font-size: 15px; }
+  .comp-cross { color: var(--muted-light); font-weight: 700; flex-shrink: 0; font-size: 15px; }
+  @media (max-width: 768px) {
+    .cf-grid { grid-template-columns: 1fr !important; gap: 16px !important; }
+    .cf-preview { position: relative !important; top: 0 !important; aspect-ratio: 1.8/1 !important; } .comp-grid { grid-template-columns: 1fr; } }
+
+  /* ─── ORDER CONFIRMATION MODAL (for Add to Cart fix) ─── */
+  .order-modal-overlay { position: fixed; inset: 0; background: rgba(26,26,26,0.6); z-index: 200; display: flex; align-items: center; justify-content: center; padding: 20px; opacity: 0; pointer-events: none; transition: opacity 0.2s; }
+  .order-modal-overlay.open { opacity: 1; pointer-events: auto; }
+  .order-modal { background: var(--card); border-radius: 18px; padding: 36px; max-width: 500px; width: 100%; box-shadow: 0 32px 80px -16px rgba(0,0,0,0.3); transform: translateY(12px); transition: transform 0.25s cubic-bezier(0.4,0,0.2,1); }
+  .order-modal-overlay.open .order-modal { transform: translateY(0); }
+  .order-modal-tag { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--accent); letter-spacing: 1.2px; text-transform: uppercase; font-weight: 600; margin-bottom: 14px; }
+  .order-modal h3 { font-family: 'Inter Tight', sans-serif; font-size: 24px; font-weight: 600; letter-spacing: -0.6px; margin: 0 0 10px; }
+  .order-modal p { font-size: 14px; color: var(--ink-soft); line-height: 1.6; margin: 0 0 22px; }
+  .order-modal-spec { background: var(--bg-alt); border-radius: 10px; padding: 16px; margin-bottom: 22px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--ink); line-height: 1.8; }
+  .order-modal-actions { display: flex; flex-direction: column; gap: 10px; }
+  .order-modal-close { background: none; border: none; position: absolute; top: 16px; right: 20px; font-size: 22px; color: var(--muted); cursor: pointer; line-height: 1; }
+
+  /* ─── PROOF GUARANTEE STRIP (under configurator price card) ─── */
+  .cf-guarantee { margin-top: 14px; padding: 12px; background: rgba(255,255,255,0.06); border-radius: 8px; display: flex; flex-direction: column; gap: 6px; }
+  .cf-guarantee-item { font-size: 11px; color: rgba(250,250,247,0.65); font-family: 'JetBrains Mono', monospace; letter-spacing: 0.3px; display: flex; align-items: flex-start; gap: 6px; line-height: 1.4; }
+  .cf-guarantee-item::before { content: '✓'; color: #7FD99A; flex-shrink: 0; font-weight: 700; }
+
+  /* ─── URGENCY DELIVERY BADGE (in configurator) ─── */
+  .cf-urgency { margin-top: 10px; background: rgba(127,217,154,0.12); border: 1px solid rgba(127,217,154,0.25); border-radius: 8px; padding: 10px 12px; font-size: 12px; color: #7FD99A; font-family: 'JetBrains Mono', monospace; letter-spacing: 0.2px; }
+  .cf-urgency strong { color: #A8F0BE; }
+
+  /* ─── TURNAROUND URGENCY STRIP ─── */
+  .urgency-strip { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px 32px; display: grid; grid-template-columns: 1fr 1px 1fr 1px 1fr; gap: 0; align-items: center; margin-top: 28px; }
+  .us-divider { background: var(--line); height: 40px; width: 1px; }
+  .us-item { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 5px; padding: 0 24px; }
+  .us-icon { width: 36px; height: 36px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-bottom: 4px; }
+  .us-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--muted); letter-spacing: 1px; text-transform: uppercase; font-weight: 600; }
+  .us-value { font-family: 'Inter Tight', sans-serif; font-size: 15px; font-weight: 600; color: var(--ink); letter-spacing: -0.3px; line-height: 1.25; }
+  .us-value em { color: var(--accent); }
+  .us-note { font-size: 12px; color: var(--muted); margin-top: 1px; }
+  @media (max-width: 640px) {
+    .urgency-strip { grid-template-columns: 1fr; gap: 16px; }
+    .us-divider { display: none; }
+    .us-item { flex-direction: row; text-align: left; gap: 12px; }
+    .us-icon { flex-shrink: 0; }
+  }
+
+/* ─── LEGAL PAGES ─── */
+.legal-intro { background:var(--bg-alt); border-radius:14px; padding:28px 32px; margin-bottom:40px; }
+.legal-intro p { font-size:15px; color:var(--ink-soft); line-height:1.7; margin:0 0 12px; }
+.legal-intro p:last-child { margin:0; }
+.legal-section { margin-bottom:48px; padding-bottom:48px; border-bottom:1px solid var(--line); }
+.legal-section:last-of-type { border-bottom:none; }
+.legal-section h2 { font-family:'Inter Tight',sans-serif; font-size:18px; font-weight:600; letter-spacing:-0.3px; color:var(--accent); margin:0 0 16px; }
+.legal-section p { font-size:14px; color:var(--ink-soft); line-height:1.75; margin:0 0 14px; }
+.legal-section p:last-child { margin:0; }
+.legal-section ul { margin:12px 0 14px 20px; padding:0; display:flex; flex-direction:column; gap:8px; }
+.legal-section ul li { font-size:14px; color:var(--ink-soft); line-height:1.65; }
+.legal-section a { color:var(--accent); text-underline-offset:3px; }
+.legal-highlight { display:flex; gap:14px; align-items:flex-start; background:var(--accent-soft); border-radius:10px; padding:18px 20px; margin:20px 0; }
+.legal-highlight-icon { width:36px; height:36px; background:var(--accent); border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0; color:#fff; margin-top:1px; }
+.legal-highlight div:last-child { font-size:14px; color:var(--ink); line-height:1.65; padding-top:8px; }
+.legal-contact { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:22px 26px; display:flex; flex-direction:column; gap:6px; margin-top:16px; }
+.legal-contact div { font-size:14px; color:var(--ink-soft); }
+.legal-contact a { color:var(--accent); }
+.legal-note { background:var(--bg-alt); border-left:3px solid var(--line); padding:16px 20px; border-radius:0 8px 8px 0; font-size:12px; color:var(--muted); line-height:1.6; margin-top:48px; font-style:italic; }
+
+/* ─── ORDER MODAL ─── */
+#ss-order-modal {
+  display: none;
+  position: fixed; inset: 0; z-index: 9999;
+  align-items: flex-end; justify-content: center;
+  padding: 0;
+}
+@media (min-width: 640px) {
+  #ss-order-modal { align-items: center; padding: 20px; }
+}
+.som-backdrop {
+  position: absolute; inset: 0;
+  background: rgba(10,8,20,0.55);
+  backdrop-filter: blur(3px);
+  opacity: 0; transition: opacity 0.25s;
+}
+#ss-order-modal.som-open .som-backdrop { opacity: 1; }
+.som-panel {
+  position: relative; z-index: 1;
+  background: var(--card); border-radius: 20px 20px 0 0;
+  padding: 28px 24px 32px;
+  width: 100%; max-width: 520px;
+  max-height: 92vh; overflow-y: auto;
+  transform: translateY(40px); opacity: 0;
+  transition: transform 0.28s cubic-bezier(0.4,0,0.2,1), opacity 0.28s;
+  box-shadow: 0 -4px 40px rgba(0,0,0,0.18);
+}
+@media (min-width: 640px) {
+  .som-panel { border-radius: 20px; transform: translateY(20px); }
+}
+#ss-order-modal.som-open .som-panel { transform: translateY(0); opacity: 1; }
+.som-close {
+  position: absolute; top: 16px; right: 16px;
+  background: var(--bg-alt); border: none; border-radius: 50%;
+  width: 32px; height: 32px; font-size: 14px; cursor: pointer;
+  color: var(--muted); display: flex; align-items: center; justify-content: center;
+}
+.som-head {
+  font-family: 'Inter Tight', sans-serif;
+  font-size: 20px; font-weight: 700; letter-spacing: -0.4px;
+  color: var(--ink); margin-bottom: 16px;
+}
+.som-spec {
+  background: var(--bg-alt); border-radius: 10px;
+  padding: 12px 16px; margin-bottom: 16px;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.som-spec-row {
+  display: flex; justify-content: space-between;
+  font-size: 13px; color: var(--ink-soft);
+}
+.som-spec-row span:last-child { color: var(--ink); font-weight: 500; }
+.som-price span:last-child { color: var(--accent); font-weight: 700; font-size: 14px; }
+.som-sub { font-size: 13px; color: var(--muted); line-height: 1.6; margin-bottom: 20px; }
+.som-fields { display: flex; flex-direction: column; gap: 14px; }
+.som-fields label { display: block; font-size: 12px; font-weight: 600; color: var(--ink-soft); margin-bottom: 5px; letter-spacing: 0.2px; }
+.som-fields input, .som-fields textarea {
+  width: 100%; padding: 10px 13px;
+  border: 1px solid var(--line); border-radius: 8px;
+  font-size: 14px; font-family: 'Inter', sans-serif;
+  color: var(--ink); background: var(--card);
+  outline: none; transition: border-color 0.15s;
+  box-sizing: border-box;
+}
+.som-fields input:focus, .som-fields textarea:focus { border-color: var(--accent); }
+.som-fields textarea { resize: vertical; min-height: 64px; }
+.som-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 480px) { .som-row { grid-template-columns: 1fr; } }
+
+/* ─── INSTAGRAM SECTION ─── */
+.ig-section { padding-top: 64px; padding-bottom: 64px; }
+.ig-head {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 28px; gap: 16px; flex-wrap: wrap;
+}
+.ig-meta { display: flex; align-items: center; gap: 14px; }
+.ig-meta svg { color: var(--accent); flex-shrink: 0; }
+.ig-handle { font-family: 'Inter Tight', sans-serif; font-size: 18px; font-weight: 700; color: var(--ink); letter-spacing: -0.3px; }
+.ig-sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
+.ig-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.ig-tile {
+  position: relative; aspect-ratio: 1/1; overflow: hidden;
+  display: block; background: var(--bg-alt);
+}
+.ig-tile img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.4s cubic-bezier(0.4,0,0.2,1);
+  display: block;
+}
+.ig-tile:hover img { transform: scale(1.06); }
+.ig-overlay {
+  position: absolute; inset: 0;
+  background: rgba(126,107,194,0.0);
+  display: flex; align-items: center; justify-content: center;
+  color: #fff; opacity: 0;
+  transition: all 0.25s;
+}
+.ig-tile:hover .ig-overlay { opacity: 1; background: rgba(126,107,194,0.45); }
+@media (max-width: 768px) {
+  .ig-grid { grid-template-columns: repeat(2, 1fr); gap: 4px; }
+  .ig-tile:nth-child(n+5) { display: none; }
+  .ig-head { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 480px) {
+  .ig-grid { grid-template-columns: repeat(2, 1fr); gap: 3px; }
+  .ig-tile:nth-child(n+5) { display: none; }
+}
+
+/* ─── FILE UPLOAD AREA ─── */
+.som-file-area {
+  border: 2px dashed var(--line); border-radius: 10px;
+  padding: 20px; text-align: center; cursor: pointer;
+  transition: all 0.2s; background: var(--bg-alt);
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+}
+.som-file-area:hover { border-color: var(--accent); background: var(--accent-soft); }
+.som-file-area svg { color: var(--accent); }
+.som-file-label { font-size: 14px; font-weight: 600; color: var(--ink); }
+.som-file-hint { font-size: 11px; color: var(--muted); font-family: 'JetBrains Mono', monospace; }
+
+/* ─── MOBILE STICKY ORDER BAR ─── */
+.cf-sticky-bar {
+  display: none;
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  background: var(--ink);
+  padding: 14px 20px 20px;
+  z-index: 200;
+  box-shadow: 0 -4px 24px rgba(0,0,0,0.2);
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.cf-sticky-bar .csb-price {
+  display: flex; flex-direction: column;
+}
+.cf-sticky-bar .csb-total {
+  font-family: 'Inter Tight', sans-serif;
+  font-size: 20px; font-weight: 700;
+  color: #fff; letter-spacing: -0.5px;
+}
+.cf-sticky-bar .csb-unit {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px; color: rgba(255,255,255,0.5);
+  letter-spacing: 0.5px; margin-top: 2px;
+}
+.cf-sticky-bar .csb-btn {
+  background: var(--accent); color: #fff;
+  border: none; border-radius: 9px;
+  padding: 12px 22px;
+  font-family: 'Inter Tight', sans-serif;
+  font-size: 14px; font-weight: 700;
+  cursor: pointer; white-space: nowrap;
+  flex-shrink: 0;
+}
+@media (max-width: 768px) {
+  .cf-sticky-bar { display: flex; }
+  body { padding-bottom: 80px; }
+}
+
+/* ─── MOBILE ORDER MODAL — sheet style ─── */
+@media (max-width: 640px) {
+  #ss-order-modal { align-items: flex-end; padding: 0; }
+  .som-panel {
+    border-radius: 20px 20px 0 0 !important;
+    max-height: 92vh !important;
+    padding-bottom: 32px !important;
+  }
+  .som-row { grid-template-columns: 1fr !important; }
+}
+
+/* ─── CROSS-SELL ─── */
+.cross-sell { padding: 64px 32px; background: var(--bg-alt); border-top: 1px solid var(--line); }
+.cs-head { font-family: 'Inter Tight', sans-serif; font-size: 24px; font-weight: 700; letter-spacing: -0.5px; color: var(--ink); margin-bottom: 28px; }
+.cs-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; max-width: 1100px; margin: 0 auto; }
+.cs-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; transition: all 0.2s; text-decoration: none; display: block; }
+.cs-card:hover { border-color: var(--accent-light); transform: translateY(-2px); box-shadow: 0 8px 24px -6px rgba(0,0,0,0.1); }
+.cs-img { aspect-ratio: 1.6/1; overflow: hidden; background: var(--bg-alt); }
+.cs-img img { width:100%; height:100%; object-fit:cover; transition: transform 0.4s; }
+.cs-card:hover .cs-img img { transform: scale(1.04); }
+.cs-body { padding: 18px 20px; }
+.cs-label { font-family: 'JetBrains Mono',monospace; font-size: 10px; color: var(--accent); letter-spacing: 1px; text-transform: uppercase; font-weight: 500; margin-bottom: 6px; }
+.cs-title { font-family: 'Inter Tight',sans-serif; font-size: 17px; font-weight: 700; color: var(--ink); letter-spacing: -0.3px; margin-bottom: 6px; }
+.cs-desc { font-size: 13px; color: var(--ink-soft); line-height: 1.55; }
+@media (max-width: 768px) { .cs-grid { grid-template-columns: 1fr; } .cross-sell { padding: 48px 20px; } }
+
+</style>
+  <link rel="canonical" href="https://stickysitch.com.au/index.html">
+</head>
+<body>
+
+<!-- ANNOUNCEMENT -->
+<div class="ann">
+  <div class="ann-track">
+    <span><span class="ann-hl">●</span> Free express shipping on orders over $100 ex-GST</span>
+    <span>Melbourne studio · Printed locally, dispatched fast</span>
+    <span><a href="sample-pack.html" class="ann-cta">Order a sample pack, $16 + GST →</a></span>
+    <span>3–5 business day turnaround · Free digital proof every order</span>
+    <span><span class="ann-hl">●</span> Free express shipping on orders over $100 ex-GST</span>
+    <span>Melbourne studio · Printed locally, dispatched fast</span>
+    <span><a href="sample-pack.html" class="ann-cta">Order a sample pack, $16 + GST →</a></span>
+    <span>3–5 business day turnaround · Free digital proof every order</span>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="index.html" class="n-logo">sticky<span>sitch.</span></a>
+  <ul class="n-links">
+    <li class="has-drop">
+      <a href="labels-on-rolls.html">Labels on Rolls</a>
+      <div class="drop">
+        <a href="labels-on-rolls.html">All Roll Labels</a>
+        <a href="labels-on-rolls.html#white">White Vinyl</a>
+        <a href="labels-on-rolls.html#clear">Clear Vinyl</a>
+        <a href="labels-on-rolls.html#silver">Silver Vinyl</a>
+        <a href="labels-on-rolls.html#paper">Paper Labels</a>
+      </div>
+    </li>
+    <li><a href="sticker-sheets.html">Sticker Sheets</a></li>
+    <li class="has-drop">
+      <a href="individual-stickers.html">Individual Stickers</a>
+      <div class="drop">
+        <a href="individual-stickers.html#die-cut">Die-Cut Stickers</a>
+        <a href="individual-stickers.html#bumper">Bumper Stickers</a>
+        <a href="contact.html?subject=Large%20format%20quote">Large Format ↗</a>
+      </div>
+    </li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="n-act">
+    <a href="labels-on-rolls.html" class="n-q">See live prices →</a>
+    <a href="https://stickysitch.com.au/cart" target="_blank" class="n-cart">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      Cart
+    </a>
+  </div>
+  <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="h-eye"><span class="h-dot"></span>Melbourne-made · Dispatched in days</div>
+      <h1>Your brand.<br><em>Printed fast.</em><br>Delivered this week.</h1>
+      <p class="h-sub">Custom labels and stickers for Australian businesses. Roll labels, sticker sheets, die-cuts &amp; bumper stickers. Free proof on every order, in your hands in 3–5 business days.</p>
+      <div class="h-btns">
+        <a href="#products" class="bp blg">See live prices →</a>
+        <a href="quiz.html" class="bo blg">Help me choose →</a>
+      </div>
+      <div class="h-checks">
+        <span><a href="artwork.html" style="color:inherit;text-decoration:none;">Free proof every order ↗</a></span>
+        <span>Free shipping on orders over $100 ex-GST</span>
+        <span>3–5 business day turnaround</span>
+        <span>From 10 stickers</span>
+      </div>
+      <div class="h-social-proof">
+        <div class="hsp-stars">★★★★★</div>
+        <a href="https://www.google.com/maps/place/Sticky+Sitch/@-37.777833,144.8540122,17z/data=!3m1!4b1!4m6!3m5!1s0xa08b8c43d43b1ec1:0x3b28aef77840222f!8m2!3d-37.7778373!4d144.8565871!16s%2Fg%2F11vypyf4h6?entry=ttu" target="_blank" rel="noopener" class="hsp-text" style="text-decoration:none;color:inherit;"><strong>5 stars</strong> · Rated by Australian businesses <span style="font-size:11px;opacity:0.65;">↗ Google</span></a>
+      </div>
+    </div>
+    <div class="h-vis">
+      <div class="h-img"><img src="assets/hero-labels.jpg" alt="Custom roll labels printed by Sticky Sitch in Melbourne" loading="eager"></div>
+      <div class="h-card">
+        <div class="h-cdot"></div>
+        <div>
+          <div class="h-ct">Order just dispatched</div>
+          <div class="h-cs">500 × ROLL LABELS · MELBOURNE</div>
+        </div>
+      </div>
+      <div class="h-badge">Free proof<br>every order</div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="ts-strip">
+  <div class="ts"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>3–5 business day turnaround</div>
+  <div class="ts-sep"></div>
+  <div class="ts"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><a href="artwork.html" style="color:inherit;text-decoration:none;">Free proof every order ↗</a></div>
+  <div class="ts-sep"></div>
+  <div class="ts"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>From 10 stickers</div>
+  <div class="ts-sep"></div>
+  <div class="ts"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 5v3h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>Free express over $100</div>
+  <div class="ts-sep"></div>
+  <div class="ts"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>Printed in Melbourne</div>
+</div>
+
+<!-- PRODUCTS -->
+<section class="sec" id="products">
+  <div class="w">
+    <div class="sh">
+      <div class="sl">What we print</div>
+      <h2>Labels &amp; stickers for<br><em>every Australian business</em></h2>
+      <p>From food brands and candle makers to cafes and creatives. If it needs a label, we print it fast. Live pricing on every standard product, custom quotes for anything outside the matrix.</p>
+    </div>
+    <div class="pg">
+      <a href="sticker-sheets.html" class="pc pc-feat">
+        <div class="pi">
+          <img src="assets/sticker-sheets.jpg" alt="Sticker Sheets">
+          <div class="pb-badge">Most recommended</div>
+        </div>
+        <div class="pb">
+          <div class="p-cat">Sticker Sheets</div>
+          <h3>Sticker Sheets</h3>
+          <p>Multiple stickers per sheet. Perfect for brand merch packs, retail giveaways and event handouts.</p>
+          <ul class="p-feats">
+            <li>White or Clear vinyl</li>
+            <li>Gloss, matte or no laminate</li>
+            <li>Sizes from 20mm</li>
+            <li>Custom shapes &amp; layouts</li>
+          </ul>
+          <div class="p-price">From <strong>$46.62</strong> + GST · Min 10 sheets</div>
+          <span class="p-cta">Shop Sticker Sheets →</span>
+        </div>
+      </a>
+      <a href="labels-on-rolls.html" class="pc">
+        <div class="pi"><img src="assets/roll-labels.jpg" alt="Labels on Rolls"></div>
+        <div class="pb">
+          <div class="p-cat">Roll Labels</div>
+          <h3>Labels on Rolls</h3>
+          <p>Waterproof vinyl, crystal-clear vinyl, silver vinyl &amp; paper labels. Perfect for product packaging.</p>
+          <ul class="p-feats">
+            <li>White, Clear, Silver vinyl &amp; Paper</li>
+            <li>Gloss or mattee laminate, free</li>
+            <li>Min 500 · sizes from 30mm</li>
+            <li>76mm core, outward-facing</li>
+          </ul>
+          <div class="p-price">From <strong>$160.00</strong> + GST</div>
+          <span class="p-cta">Shop Roll Labels →</span>
+        </div>
+      </a>
+      <a href="individual-stickers.html" class="pc">
+        <div class="pi"><img src="assets/die-cut.jpg" alt="Individual Stickers"></div>
+        <div class="pb">
+          <div class="p-cat">Individual Stickers</div>
+          <h3>Die-Cut &amp; Bumper</h3>
+          <p>Custom-shape die-cut singles plus outdoor-grade bumper stickers for vehicles, merch and events.</p>
+          <ul class="p-feats">
+            <li>Any shape, any size for die-cut</li>
+            <li>UV-rated outdoor bumpers (5+ yrs)</li>
+            <li>Die-cut from 10 · Bumpers from 10</li>
+            <li>Kiss-cut option available</li>
+          </ul>
+          <div class="p-price">From <strong>$39.90</strong> + GST</div>
+          <span class="p-cta">Shop Individual Stickers →</span>
+        </div>
+      </a>
+    </div>
+    <div class="qbar">
+      <div>
+        <h3>Non-standard size or unusual shape?</h3>
+        <p>No quote form, no waiting. Email us your size and quantity and we'll turn a price around in a few hours.</p>
+      </div>
+      <a href="contact.html?subject=Custom%20quote%20request" class="bp">Get a free quote →</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="sec sec-alt">
+  <div class="w">
+    <div class="sh">
+      <div class="sl">Why choose us</div>
+      <h2>Fast. Reliable.<br><em>Actually easy to deal with.</em></h2>
+    </div>
+    <div class="why-g">
+      <div class="wc">
+        <div class="wi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+        <div><h4>3–5 Day Turnaround</h4><p>Printed in Melbourne, not overseas. Your labels are ready in days, not weeks. Order today, labels this week.</p></div>
+      </div>
+      <div class="wc">
+        <div class="wi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3 8-8"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+        <div><h4>Free Proof Every Order</h4><p>Digital proof sent before printing anything. You approve it, we print. No surprises, no wasted money.</p></div>
+      </div>
+      <div class="wc">
+        <div class="wi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 5v3h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+        <div><h4>Free Express Shipping</h4><p>Free Australia-wide express shipping on orders over $100. Most metro customers get labels 1–2 days after dispatch.</p></div>
+      </div>
+      <div class="wc">
+        <div class="wi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M2 11h20"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></div>
+        <div><h4>Low Minimums</h4><p>Sheets and individual stickers from 10. Roll labels from 500. Custom quantities available, just ask.</p></div>
+      </div>
+      <div class="wc">
+        <div class="wi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div>
+        <div><h4>Waterproof &amp; Durable</h4><p>White and clear vinyl labels are waterproof, oil-proof and tear-proof. Built for fridges, bottles and the real world.</p></div>
+      </div>
+      <div class="wc">
+        <div class="wi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div><h4>Printed in Melbourne</h4><p>You're talking directly to the team running the press, not a support bot in another timezone. If something isn't right, you call Emmanuel directly and we fix it the same day.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY STICKY SITCH -->
+<section class="sec">
+  <div class="w">
+    <div class="sh">
+      <div class="sl">Why Sticky Sitch</div>
+      <h2>You've seen the others.<br><em>Here's the difference.</em></h2>
+      <p>Stickeroo, Vistaprint, offshore print platforms, we know you've looked. Here's what's actually different about ordering with us.</p>
+    </div>
+    <div class="comp-grid">
+      <div class="comp-card comp-us">
+        <div class="comp-head"><span class="comp-badge">Sticky Sitch</span></div>
+        <ul class="comp-list">
+          <li><span class="comp-tick">✓</span> Real Melbourne studio, talk to the people running the press</li>
+          <li><span class="comp-tick">✓</span> Free digital proof on every single order, before anything prints</li>
+          <li><span class="comp-tick">✓</span> 3–5 business day turnaround, not 3–5 weeks from overseas</li>
+          <li><span class="comp-tick">✓</span> Live pricing, no quote forms, no waiting for a price</li>
+          <li><span class="comp-tick">✓</span> Minimums from 10, not 500 or 1,000 to start</li>
+          <li><span class="comp-tick">✓</span> If we make a mistake, we reprint it. Free.</li>
+          <li><span class="comp-tick">✓</span> One team, one conversation, from order to delivery</li>
+        </ul>
+      </div>
+      <div class="comp-card comp-them">
+        <div class="comp-head"><span class="comp-badge comp-badge-grey">Typical offshore platforms</span></div>
+        <ul class="comp-list">
+          <li><span class="comp-cross">✗</span> Customer service bots in different timezones</li>
+          <li><span class="comp-cross">✗</span> Proofs cost extra, or you don't get one at all</li>
+          <li><span class="comp-cross">✗</span> 2–4 week production + shipping time</li>
+          <li><span class="comp-cross">✗</span> Rigid template systems, limited shapes and sizes</li>
+          <li><span class="comp-cross">✗</span> Minimum 500–1,000 units before you can order</li>
+          <li><span class="comp-cross">✗</span> Disputes handled by email with no clear outcome</li>
+          <li><span class="comp-cross">✗</span> No local accountability when something goes wrong</li>
+        </ul>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:32px;">
+      <a href="#products" class="bp">See live prices →</a>
+      <a href="contact.html" class="bo" style="margin-left:12px;">Talk to us first →</a>
+    </div>
+  </div>
+</section>
+
+<!-- USE CASES -->
+<section class="sec">
+  <div class="w">
+    <div class="sh">
+      <div class="sl">What it sticks to</div>
+      <h2>Labels for every<br><em>product and industry</em></h2>
+    </div>
+    <div class="ug">
+      <div class="uc">
+        <div class="uci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11h6m-6 4h6M5 7l7-4 7 4v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z"/></svg></div>
+        <h4>Cosmetics &amp; Beauty</h4><p>Waterproof labels for serums, moisturisers and beauty products. Oil-resistant, won't peel in the bathroom.</p>
+        <span class="utag">White Vinyl Roll Labels</span>
+      </div>
+      <div class="uc">
+        <div class="uci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7l-4-4H5z"/><path d="M9 3v6h6V3"/></svg></div>
+        <h4>Food &amp; Beverage</h4><p>Grease-proof and moisture-resistant. Handles fridge and pantry conditions without lifting at the edges.</p>
+        <span class="utag">Clear or White Vinyl</span>
+      </div>
+      <div class="uc">
+        <div class="uci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v6"/><circle cx="12" cy="14" r="8"/></svg></div>
+        <h4>Candles &amp; Lifestyle</h4><p>Clear labels that look printed directly on glass. Heat-resistant, premium-looking and clean.</p>
+        <span class="utag">Clear Vinyl Roll Labels</span>
+      </div>
+      <div class="uc">
+        <div class="uci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></svg></div>
+        <h4>Retail &amp; Packaging</h4><p>High-impact gloss labels for shelf-ready products. Strong adhesive on cardboard, plastic, glass and metal.</p>
+        <span class="utag">White Vinyl Gloss</span>
+      </div>
+      <div class="uc">
+        <div class="uci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3l-2 6h18l-2-6zM3 9v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9M9 13a3 3 0 0 0 6 0"/></svg></div>
+        <h4>Events &amp; Promotions</h4><p>Quick-turn sticker sheets for launches, markets and pop-ups. Low minimums, fast delivery, no drama.</p>
+        <span class="utag">Sticker Sheets</span>
+      </div>
+      <div class="uc">
+        <div class="uci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 16H9m10 0h2v-3.87a4 4 0 0 0-.59-2.09L17 5H7L3.59 10.04A4 4 0 0 0 3 12.13V16h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></div>
+        <h4>Outdoor &amp; Vehicles</h4><p>UV-resistant outdoor vinyl for bumper stickers, window decals and outdoor signage. Won't fade or peel.</p>
+        <span class="utag">Bumper Stickers</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="sec sec-alt">
+  <div class="w">
+    <div class="sh">
+      <div class="sl">The process</div>
+      <h2>Order today.<br><em>Labels on your desk this week.</em></h2>
+    </div>
+    <div class="steps3">
+      <div class="step3">
+        <div class="step3-num">STEP 01</div>
+        <h4>Configure &amp; pay</h4>
+        <p>Pick your product, set your size, material and quantity. Live price update on every standard order. Custom shapes and outsized formats get a quick quote instead. Pay online with card or PayPal.</p>
+      </div>
+      <div class="step3">
+        <div class="step3-num">STEP 02</div>
+        <h4>Free digital proof</h4>
+        <p>Within hours you'll see exactly how it will print. Free unlimited revisions until it's exactly right. Nothing prints until you approve.</p>
+      </div>
+      <div class="step3">
+        <div class="step3-num">STEP 03</div>
+        <h4>Printed &amp; shipped</h4>
+        <p>Production runs the day after artwork approval. We ship via the fastest available courier, usually 1–2 business days Australia-wide.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec">
+  <div class="w">
+    <div class="reviews-head">
+      <div>
+        <div class="sl">What customers say</div>
+        <h2>Businesses that<br><em>stick with us</em></h2>
+      </div>
+      <div class="reviews-rating">
+        <div class="google-g">G</div>
+        <div class="reviews-rating-stars">
+          <div class="stars">★ ★ ★ ★ ★ <b>5.0</b></div>
+          <span>From 28+ verified Google reviews</span>
+        </div>
+      </div>
+    </div>
+    <div class="rg">
+      <div class="rc">
+        <div class="rc-head"><div class="rc-av av-1">MP</div><div class="rc-meta"><span class="rc-name">Mary Popit</span><span class="rc-date">9 weeks ago</span></div></div>
+        <span class="rc-stars">★ ★ ★ ★ ★</span>
+        <p>First time ordering. Super happy with our stickers for our business. Need to find something else to order…</p>
+        <span class="rc-badge">Verified Google review</span>
+      </div>
+      <div class="rc">
+        <div class="rc-head"><div class="rc-av av-2">LL</div><div class="rc-meta"><span class="rc-name">Lucille Lerma</span><span class="rc-date">10 weeks ago</span></div></div>
+        <span class="rc-stars">★ ★ ★ ★ ★</span>
+        <p>1000/10 quality, 1000000/10 customer service, 10000000000000/10 business. Thank you sticky sitch, bless up 🙏</p>
+        <span class="rc-badge">Verified Google review</span>
+      </div>
+      <div class="rc">
+        <div class="rc-head"><div class="rc-av av-3">NF</div><div class="rc-meta"><span class="rc-name">Naomi F</span><span class="rc-date">8 months ago</span></div></div>
+        <span class="rc-stars">★ ★ ★ ★ ★</span>
+        <p>Really happy with the quality and value for money! Perfect for our take home meal food range. Will be ordering again soon!</p>
+        <span class="rc-badge">Verified Google review</span>
+      </div>
+      <div class="rc">
+        <div class="rc-head"><div class="rc-av av-4">BQ</div><div class="rc-meta"><span class="rc-name">Brandon Quach<span>· Local Guide</span></span><span class="rc-date">June 2024</span></div></div>
+        <span class="rc-stars">★ ★ ★ ★ ★</span>
+        <p>We used Sticky Sitch for our wedding bonbonnieres and they came out great. The team were easy to work with and the stickers themselves were exceptional quality.</p>
+        <span class="rc-badge">Verified Google review</span>
+      </div>
+    </div>
+    <a href="https://www.google.com/search?q=sticky+sitch+melbourne+reviews" target="_blank" rel="noopener" class="reviews-link">Read all reviews on Google →</a>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="sec ig-section">
+  <div class="w">
+    <div class="ig-head">
+      <div class="ig-meta">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+        <div>
+          <div class="ig-handle">@stickysitch__</div>
+          <div class="ig-sub">Labels made in Melbourne, delivered this week</div>
+        </div>
+      </div>
+      <a href="https://www.instagram.com/stickysitch__/" target="_blank" rel="noopener" class="bo">Follow on Instagram →</a>
+    </div>
+    <div style="width:100%;margin-top:16px;">
+      <script src="https://cdn.jsdelivr.net/npm/@mirrorapp/iframe-bridge@latest/dist/index.umd.js"></script>
+      <iframe onload="iFrameSetup(this)" src="https://app.mirror-app.com/feed-instagram/b9ba6bc2-afd4-4c01-a895-e2479e232c9c/preview" style="width:100%;border:none;overflow:hidden;" scrolling="no"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- PACKLABB -->
+<section class="sec sec-alt">
+  <div class="w">
+    <div class="cs-w">
+      <div class="cs-t">
+        <div class="sl">Sister brand</div>
+        <h2>Also need printed cans?</h2>
+        <p>Packlabb is our UV direct-printing service for clear PET cans. Same Melbourne team. Custom printed cans from 1 unit, in your hands in 2–3 days. No stickers. Printed directly on the can.</p>
+        <ul class="csl">
+          <li>330ml and 500ml clear PET cans</li>
+          <li>UV print direct on can, not a sticker or wrap</li>
+          <li>No minimum order, start from 1 sample for $15</li>
+          <li>2–3 day turnaround · Free proof included</li>
+        </ul>
+        <a href="https://packlabb.com.au" target="_blank" class="bp">Explore Packlabb →</a>
+      </div>
+      <div class="csb">
+        <div class="csblo">pack<span>labb.</span></div>
+        <div class="csbta">Where packaging gets made</div>
+        <div class="csbs">
+          <div class="csbst"><strong>2–3 days</strong><span>turnaround</span></div>
+          <div class="csbst"><strong>1 can</strong><span>minimum</span></div>
+          <div class="csbst"><strong>$15</strong><span>sample</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ TEASER -->
+<section class="sec">
+  <div class="w">
+    <div class="fwrap">
+      <div class="fl">
+        <div class="sl">FAQ</div>
+        <h2>Common questions answered</h2>
+        <p>Can't find what you need? We're easy to reach. Or read the full FAQ for more.</p>
+        <a href="faq.html" class="bo bsm">See all FAQs →</a>
+      </div>
+      <div>
+        <div class="fi"><button class="fq">What's the minimum order quantity?<span class="fqi">+</span></button><div class="fa">Roll labels start at 500. Sticker sheets, die-cut and bumper stickers all start at 10. Need a custom quantity? Use the Custom Quote form and we'll build it for you.</div></div>
+        <div class="fi"><button class="fq">How long does it take?<span class="fqi">+</span></button><div class="fa">3–5 business days from artwork approval. Roll labels are 4–5 days production; sheets, die-cut and bumper are 2–3 days. Add 1–2 business days for express shipping. We print in Melbourne, that's why turnaround is days, not weeks.</div></div>
+        <div class="fi"><button class="fq">What file formats do you accept?<span class="fqi">+</span></button><div class="fa">Adobe Illustrator (.ai), PDF with embedded fonts, or high-res PNG at 300dpi+. CMYK preferred but RGB accepted, we convert it. Our team checks every file before printing.</div></div>
+        <div class="fi"><button class="fq">Do I have to pay for a proof?<span class="fqi">+</span></button><div class="fa">Never. Every order includes a free digital proof. Nothing prints until you approve it. If it's not right, we revise it free.</div></div>
+        <div class="fi"><button class="fq">Are the labels waterproof?<span class="fqi">+</span></button><div class="fa">White and clear vinyl labels are waterproof, oil-proof, grease-proof and tear-proof. Paper labels are not waterproof, best for dry environments like pantry items and gift boxes.</div></div>
+        <div class="fi"><button class="fq">Can I get a custom shape?<span class="fqi">+</span></button><div class="fa">Yes, on sheets and individual stickers. Roll labels require rounded corners, minimum 1mm radius. Use the Custom Quote form for custom shape enquiries.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<div class="fcta">
+  <div class="fcta-i">
+    <div class="fcta-tag">Ready to order?</div>
+    <h2>Your label.<br>Printed today.<br><em>Delivered this week.</em></h2>
+    <p>The live pricing configurator, free proofs, local Melbourne team. The fastest way to get labels right.<br>Free proof on every order. Free shipping on orders over $100 ex-GST.</p>
+    <div class="fcta-bs">
+      <a href="#products" class="bp blg">See live prices →</a>
+      <a href="contact.html?subject=Custom%20quote%20request" class="bo blg">Get a Custom Quote</a>
+    </div>
+    <div class="fcta-m">
+      <span>ABN 61 661 239 943</span><span>·</span>
+      <span>Melbourne, Australia</span><span>·</span>
+      <span>Mon–Fri 9am–5pm</span><span>·</span>
+      <a href="tel:+61405136951">0405 136 951</a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft">
+    <div class="fbr">
+      <div class="flo">sticky<span>sitch.</span></div>
+      <p>Custom labels and stickers, printed in Melbourne. Fast turnaround, free proofs, free shipping over $100.</p>
+      <div class="fco">
+        <div><a href="mailto:info@stickysitch.com.au">info@stickysitch.com.au</a></div>
+        <div><a href="tel:+61405136951">0405 136 951</a>, Emmanuel</div>
+        <div>Mon–Fri 9am–5pm AEST</div>
+      </div>
+    </div>
+    <div class="fcol">
+      <div class="fct">Products</div>
+      <a href="labels-on-rolls.html">Labels on Rolls</a>
+      <a href="sticker-sheets.html">Sticker Sheets</a>
+      <a href="individual-stickers.html#die-cut">Die-Cut Stickers</a>
+      <a href="individual-stickers.html#bumper">Bumper Stickers</a>
+      <a href="contact.html?subject=Custom%20quote%20request">Custom Shapes</a>
+      <a href="sample-pack.html">Sample Pack</a>
+    </div>
+    <div class="fcol">
+      <div class="fct">Help</div>
+      <a href="quiz.html">Help Me Choose</a>
+      <a href="materials.html">Materials Guide</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="contact.html?subject=Custom%20quote%20request">Get a Custom Quote</a>
+    </div>
+    <div class="fcol">
+      <div class="fct">Company</div>
+      <a href="about.html">About Us</a>
+      <a href="https://packlabb.com.au" target="_blank">Packlabb ↗</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+  <div class="fb">
+    <div>© 2026 Sticky Sitch · ABN 61 661 239 943 · Printed in Melbourne</div>
+    <div class="fps">
+      <span>Visa</span><span>Mastercard</span><span>AmEx</span><span>PayPal</span><span>Apple Pay</span><span>Google Pay</span>
+    </div>
+  </div>
+</footer>
+
+<!-- HELP FAB -->
+<div class="help-fab" id="help-fab">
+  <button class="help-fab-toggle" id="hf-toggle" aria-label="Need help?">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+    <span class="hf-label">Need help?</span>
+  </button>
+  <div class="help-fab-panel">
+    <div class="hfp-h">Lost? We've got you.</div>
+    <div class="hfp-s">Most first-time customers aren't sure what they need. Pick the easiest way to chat.</div>
+    <div style="display:flex;flex-direction:column;gap:6px;">
+      <a href="quiz.html" class="hfa">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        <span><span class="hfa-name">Take the 60-sec quiz</span><span class="hfa-meta">We'll figure it out together</span></span>
+      </a>
+      <a href="sample-pack.html" class="hfa">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+        <span><span class="hfa-name">Order a sample pack</span><span class="hfa-meta">$16 + GST · credited on first order</span></span>
+      </a>
+      <a href="tel:+61405136951" class="hfa">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span><span class="hfa-name">Call Emmanuel</span><span class="hfa-meta">0405 136 951 · Mon–Fri 9–5</span></span>
+      </a>
+      <a href="mailto:info@stickysitch.com.au" class="hfa">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span><span class="hfa-name">Email us</span><span class="hfa-meta">info@stickysitch.com.au</span></span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.querySelectorAll('.fq').forEach(btn => btn.addEventListener('click', () => btn.parentElement.classList.toggle('open')));
+  const fab = document.getElementById('help-fab'), tg = document.getElementById('hf-toggle');
+  if (fab && tg) {
+    tg.addEventListener('click', e => { e.stopPropagation(); fab.classList.toggle('open'); });
+    document.addEventListener('click', e => { if (!fab.contains(e.target)) fab.classList.remove('open'); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') fab.classList.remove('open'); });
+  }
+</script>
+</body>
+</html>

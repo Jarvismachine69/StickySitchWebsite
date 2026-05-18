@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stickysitch.com.au/sitemap.xml
